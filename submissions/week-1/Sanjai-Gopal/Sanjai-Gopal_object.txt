@@ -1,0 +1,12 @@
+﻿Name: Sanjai Gopal
+GitHub: Sanjai-Gopal
+College: Sri Krishna College of Engineering and Technology (B.Tech AIDS, 2025-2029)
+
+1. About Me
+You can call me Sanjai. I am an engineering student who enjoys building clean web apps and exploring minimalist UI/UX, typography, and functional product design. I like brands that keep interfaces calm, fast, and intentional—such as Teenage Engineering, Braun (Dieter Rams), and Nothing.
+
+2. My Everyday Object: Modular Desk Lamp
+- The What: A compact, USB-C rechargeable modular desk lamp with a tactile rotary dimmer.
+- The Why: Late-night coding and study sessions often cause eye strain under harsh overhead lighting or cluttered desk setups with tangled power bricks. A focused, glare-free desk lamp solves both lighting fatigue and cable clutter.
+- The Who: College students, developers, and remote workers who spend long hours at compact study desks or shared dorm rooms.
+- The Wow (USP): An integrated e-ink Pomodoro timer and ambient color-temperature auto-shift in the base, controlled by a single weighted brass/aluminum dial—no phone app required, zero distractions.
